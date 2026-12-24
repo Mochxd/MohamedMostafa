@@ -72,7 +72,7 @@
   testTagsAsResourceId = true
 }
 Modifier.testTag("login_button")</code></pre></div>
-    <div><h4>Log every Selenium action in one place</h4><p>Wrap the driver once and your listener hears every click, with no logging in the tests.</p><pre tabindex="0"><code>WebDriver driver =
+    <div><h4>Log every Selenium action in one place</h4><p>Wrap the driver once and your listener hears every click, with no logging in the tests. Make the listener class public, or its methods won’t run.</p><pre tabindex="0"><code>WebDriver driver =
   new EventFiringDecorator&lt;&gt;(
     new MyListener()
   ).decorate(new ChromeDriver());</code></pre></div>

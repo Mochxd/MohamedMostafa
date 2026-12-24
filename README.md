@@ -8,6 +8,7 @@ It is plain HTML, CSS and JavaScript, with no build step and no outside requests
 
 - **Text, dates and contact details:** `index.html`
 - **A fix:** edit its row in the `fixes` list in `index.html`. The first screen reads its text from there. Its beetle is the matching line of `BUGS` in `script.js`.
+- **A story, a tip or the video:** the `stories` section in `index.html`
 - **Pull request counts:** the list under "one dot per merged pull request" in `script.js`, plus the total and date in `index.html`
 - **CV:** replace `Mohamed CV.pdf`, keeping the name
 - **Portrait:** `portrait.js` holds the dots, made from a photo with `tools/portrait.py photo.jpg`

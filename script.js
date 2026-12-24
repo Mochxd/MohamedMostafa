@@ -275,3 +275,9 @@ perform('press');
   let queued = false;
   addEventListener('scroll', () => { if (!queued) { queued = true; requestAnimationFrame(() => { queued = false; draw(); }); } }, { passive: true });
 }
+
+// the big words in the stories act out their bug once, when they are scrolled into view
+const act = new IntersectionObserver(seen => seen.forEach(e => {
+  if (e.isIntersecting) { e.target.classList.remove('wait'); act.unobserve(e.target); }
+}), { threshold: .9 });
+document.querySelectorAll('.drop, .mask').forEach(el => { el.classList.add('wait'); act.observe(el); });

@@ -59,6 +59,35 @@ section>h2+.dim{margin-top:12px;max-width:60ch}
 .grp div{display:flex;flex-wrap:wrap;gap:9px}
 .grp i{width:11px;height:11px;border-radius:50%;background:var(--c)}
 
+/* stories */
+.film{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:28px 5vw;align-items:center;margin-top:56px;text-decoration:none}
+.film>span:last-child{display:grid;gap:12px;justify-items:start}
+.film strong{font-size:clamp(24px,2.3vw,34px);font-weight:550;line-height:1.15;letter-spacing:-.02em;text-wrap:balance}
+.film u{text-decoration-color:#6d6d78;text-underline-offset:4px;text-decoration-thickness:1px;padding:8px 0}
+.film:hover u{text-decoration-color:currentColor}
+.still{display:grid;place-items:center;aspect-ratio:16/9;border-radius:18px;background:radial-gradient(circle,#3a3a43 1.6px,transparent 2px) 0 0/14px 14px,#111114}
+.still i{width:20%;aspect-ratio:.9;background:radial-gradient(circle,#fff 2.3px,transparent 2.8px) 0 0/7px 7px;clip-path:polygon(0 0,100% 50%,0 100%);transition:transform .5s cubic-bezier(.3,1.5,.5,1)}
+.film:hover .still i{transform:scale(1.18)}
+.tales{margin-top:72px;border-top:1px solid var(--hair)}
+.tales li{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:14px 5vw;align-items:center;border-bottom:1px solid var(--hair);padding:36px 0}
+.tales div p{color:var(--dim);max-width:54ch;margin-top:6px}
+.tales a{display:inline-block;padding:10px 0}
+.spec{font-size:clamp(25px,3.5vw,50px);font-weight:500;letter-spacing:-.02em;line-height:1.5;white-space:nowrap}
+.drop i{display:inline-block;font-style:normal;color:#ff8f7a;transform:translateY(.62em) rotate(24deg);transition:transform .9s cubic-bezier(.5,0,.8,1.4) .5s,color .4s .5s}
+.drop i+i{transform:translateY(.5em) rotate(-18deg);transition-delay:.7s}
+.mask{display:grid}
+.mask span{grid-area:1/1;transition:opacity .4s .9s}
+.mask span:first-child{opacity:0}
+.wait.drop i{transform:none;color:inherit}
+.wait.mask span:first-child{opacity:1}
+.wait.mask span:last-child{opacity:0}
+.sub{margin-top:72px;font-size:26px}
+.tips{display:grid;grid-template-columns:1fr 1fr;gap:40px 5vw;margin-top:24px}
+h4{margin:0;font-size:20px;font-weight:600;line-height:1.25}
+.tips p{color:var(--dim);margin-top:6px;max-width:50ch}
+pre{margin:16px 0 0;padding:18px 20px;border-radius:14px;background:#141417;overflow-x:auto;font:15px/1.6 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+pre code{font-size:1em;overflow-wrap:normal}
+
 /* gestures */
 #gestures{display:grid;grid-template-columns:1fr 1fr;gap:40px 6vw;align-items:center}
 #gestures .dim{margin-top:14px;max-width:50ch}
@@ -110,7 +139,7 @@ section>h2+.dim{margin-top:12px;max-width:60ch}
 #stops time{color:var(--dim)}
 #stops h3{margin:2px 0 6px}
 #stops p{color:var(--dim)}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:56px 6vw;max-width:1120px;margin:40px auto 0}
+.two{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:56px 4vw;max-width:1240px;margin:40px auto 0}
 .two h3{font-size:26px}
 dl{margin-top:20px}
 dt{font-weight:600;border-top:1px solid var(--hair);padding-top:14px}
@@ -120,6 +149,7 @@ footer{border-top:1px solid var(--hair)}
 .mail{font-size:clamp(20px,3.4vw,44px);letter-spacing:-.02em;margin:22px 0 14px;overflow-wrap:anywhere}
 footer .links{color:var(--dim)}
 
+@media(max-width:1000px){.two{grid-template-columns:1fr 1fr}}
 @media(max-width:900px){
   .fixes li{grid-template-columns:96px minmax(0,1fr);gap:2px 20px}
   .fixes canvas{grid-row:1/4}
@@ -127,11 +157,12 @@ footer .links{color:var(--dim)}
 }
 @media(max-width:720px){
   .hero{grid-template-columns:minmax(0,1fr);grid-template-rows:auto 345px auto;height:auto;min-height:100svh;row-gap:20px}
-  .bar{padding-top:10px}.bar .dim{display:block;margin-top:-10px}.bar p,.bar nav{width:100%}.bar nav{gap:0 18px}
+  .bar{padding-top:10px}.bar .dim{display:block;margin-top:-10px}.bar p,.bar nav{width:100%}.bar nav{gap:0 14px;font-size:15px}
   .card{grid-row:3;justify-self:start;padding-bottom:0;align-self:start}
   .card>div{min-height:170px}
   .intro{grid-row:4}
-  #gestures,.two{grid-template-columns:minmax(0,1fr)}
+  pre{padding:16px;font-size:13px}
+  #gestures,.two,.film,.tales li,.tips{grid-template-columns:minmax(0,1fr)}
   .grp{grid-template-columns:70px 1fr}.grp div{grid-column:1/-1}
   #stops{padding-top:90px}
   #stops li:nth-child(n){width:auto;margin-left:74px;text-align:left}

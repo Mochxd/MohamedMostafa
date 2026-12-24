@@ -1,68 +1,23 @@
-# This is My Portfolio Website
+# Mohamed Mostafa's bug collection
 
-![Mohamed Website](https://github.com/Mochxd/MohamedMostafa.github.io/assets/122634626/1e09344f-24e4-4952-ae1f-8a487a7dbefc)
+My portfolio. Eight bugs crawl over the first screen, and each one is a bug I fixed in Appium, Selenium or SHAFT. Catch one to read what it did and open the pull request.
 
-Welcome to my portfolio website repository!
-This README provides an overview of my personal portfolio website, including its features, technologies used, setup instructions, and more.
+It is plain HTML, CSS and JavaScript, with no build step and no outside requests.
 
-## Table of Contents
+## Run it
 
-- [Overview](#overview)
-- [Features](#features)
-- [Technologies Used](#technologies-used)
-- [Getting Started](#getting-started)
-- [Project Structure](#project-structure)
+```bash
+python3 -m http.server
+```
 
-## Overview
+Then open http://localhost:8000. Opening `index.html` directly works too.
 
-My portfolio website is a showcase of my skills, projects, and experiences. It's designed to provide visitors with insights into my background and accomplishments.
+## Change it
 
-## Features
+- **Text, dates and contact details:** `index.html`
+- **A bug in the collection:** edit its `<article data-bug="…">` in `index.html`, and its look in `BUGS` at the top of `script.js`
+- **Pull request counts:** `GROUPS` in `script.js`, plus the total and date in the "merged pull requests" section of `index.html`
+- **CV:** replace `Mohamed CV.pdf`, keeping the name
+- **Colours:** the variables at the top of `style.css`
 
-- **Home:** An introduction to who I am and what I do.
-- **Education:** Information about my educational background.
-- **Courses:** List of relevant courses I've completed.
-- **Certification:** Displaying certifications I've earned.
-- **Projects:** Showcasing projects I've worked on.
-- **Skills:** Highlighting my technical skills.
-- **Contact:** Allowing visitors to get in touch with me.
-
-## Technologies Used
-
-- **HTML:** For structuring the content and layout.
-- **CSS:** Styling and visual enhancements.
-- **JavaScript:** Implementing interactivity and dynamic elements.
-
-
-## Getting Started
-
-To view the project locally, follow these steps:
-
-1. **Clone the Repository:**
-
-   ```bash
-   git clone https://github.com/Mochxd/MohamedMostafa.github.io
-
-2. **Open the Project:**
-- Navigate to the project folder.
-- Open the index.html file in a web browser to view the website.
-
-
-**Project Structure:**
-- ├── index.html
-- ├── education.html
-- ├── courses.html
-- ├── Certifiactions.html
-- ├── Projects.html
-- ├── Skills.html
-- ├── Contact.html
-- ├── css/
-- │   ├── styles.css
-- │   └── ...
-- ├── js/
-- │   ├── script.js
-- │   └── ...
-- ├── img/
-- │   ├── preview.png
-- │   └── ...
-- └── README.md
+Fonts are Dela Gothic One and Atkinson Hyperlegible. Their licences are in `fonts/`.

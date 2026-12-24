@@ -1,48 +1,134 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta http-equiv="X-UA-Compatible" content="IE-edge">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Mohamed Mostafa Protoflio</title>
-        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
-        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4" crossorigin="anonymous"></script>
-        <link rel="stylesheet" href="style.css">
-        <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Poppins"/>
-        <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-    </head>
-    <body>
-        <header class="header">
-            <nav>
-                <a href="index.html" class="logo">Mohamed Mostafa</a>
-                <div class="bx bx-menu" id="menu-icon"></div>
-                <ul class="navlist">   
-                    <li><a href="index.html" class="active">Home</a></li>
-                    <li><a href="education.html" >Education</a></li>
-                    <li><a href="courses.html">Courses</a></li>
-                    <li><a href="certifications.html">Certifications</a></li>
-                    <li><a href="Projects.html">Projects</a></li>
-                    <li><a href="skills.html">Skills</a></li>
-                    <li><a href="contact.html">Contact</a></li>
-                </ul> 
-            </nav>
-        </header>
-            <section class="home">
-                <div class="home-content">
-                        <h1>Hi, I'm <span id="name"> Mohamed Mostafa</span></h1>
-                        <h3>QA & Testing Automation Engineer</h3>
-                        <p>I am a dedicated quality control professional with a passion for ensuring that products meet the highest standards of quality.With experience in software testing across various business domains, I’m always willing to go the extra mile to ensure the quality of the product.</p>
-                    <div class="btn-box">
-                        <a href="./Mohamed CV.pdf" download class="download-btn">Download CV<i class="fa fa-download"></i></a>
-                    </div>
-                </div>
-                <div class="home-sci">
-                    <a href="https://www.linkedin.com/in/mochxd/"><i class='bx bxl-linkedin-square'></i></a>
-                    <a href="https://github.com/Mochxd"><i class='bx bxl-github'></i></a>
-                </div>
-                    <div class="image"></div>
-            </section>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mohamed Mostafa's bug collection</title>
+<meta name="claude:search" content="A playful personal portfolio for a test automation engineer. Cartoon beetles crawl over the first screen, and catching one shows a real software bug that was fixed in Appium, Selenium or SHAFT. Bright yellow and deep violet, with a magnifying glass portrait, an insect collection, a phone that performs gestures, a career timeline and contact details.">
+<meta name="description" content="Mohamed Mostafa is a QA and test automation engineer who fixes bugs in Appium, Selenium and SHAFT. Catch a few of them.">
+<meta property="og:title" content="Mohamed Mostafa's bug collection">
+<meta property="og:description" content="QA and test automation engineer. The bugs crawling on this page are ones I really fixed.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/dela-gothic-one-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#collection">Skip to the collection</a>
+
+<header class="hero" id="top">
+  <nav aria-label="Sections">
+    <a href="#collection">Collection</a>
+    <a href="#swarm">Open source</a>
+    <a href="#gestures">Gestures</a>
+    <a href="#path">Background</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="field" id="field"></div>
+  <div class="intro">
+    <h1>Mohamed Mostafa</h1>
+    <p class="lead">I’m a QA and test automation engineer. I find bugs in the tools other testers rely on, and then I send the fix.</p>
+    <p class="actions">
+      <a class="btn" href="Mohamed%20CV.pdf" download>Download CV</a>
+      <a class="btn ghost" href="https://github.com/Mochxd">GitHub</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/mochxd/">LinkedIn</a>
+    </p>
+  </div>
+  <div class="glass" id="glass">
+    <div class="handle"></div>
+    <div class="lens"><img src="Personal.jpg" width="449" height="626" alt="Mohamed Mostafa, smiling, in a light grey hoodie"></div>
+  </div>
+  <div class="game">
+    <p><strong id="count">8 bugs are loose up here.</strong> <span id="hint">I fixed every one of them for real. Catch one to see what it did.</span></p>
+    <button id="all" type="button">Catch them all</button>
+  </div>
+</header>
+
+<main>
+<section class="collection" id="collection">
+  <h2>The collection</h2>
+  <p class="sub">Eight fixes that were merged into Appium, Selenium and SHAFT, the tools behind a lot of the world’s web and mobile tests.</p>
+  <div class="tray">
+    <article data-bug="0"><h3>Port nibbler</h3><p>Typing <code>--port 4723abc</code> started the server on 4723 and said nothing about the rest. Now Appium warns you.</p><a href="https://github.com/appium/appium/pull/23175">appium #23175</a></article>
+    <article data-bug="1"><h3>Backwards crawler</h3><p>Asking an iPhone list to scroll down dragged it the wrong way. At the top of the list, nothing moved at all.</p><a href="https://github.com/appium/appium-mcp/pull/632">appium-mcp #632</a></article>
+    <article data-bug="2"><h3>Confused shaker</h3><p>It refused to shake a remote iPhone: “action=shake is iOS-only. Current session platform is ‘iOS’.”</p><a href="https://github.com/appium/appium-mcp/pull/509">appium-mcp #509</a></article>
+    <article data-bug="3"><h3>Digit-phobic framer</h3><p>Selenium could not switch to a frame whose id starts with a number, because <code>frame#1</code> is not valid CSS.</p><a href="https://github.com/SeleniumHQ/selenium/pull/18274">selenium #18274</a></article>
+    <article data-bug="4"><h3>Shadow lurker</h3><p>“Find the paragraph below this one” worked on a whole page, but threw an error when you searched inside a single element.</p><a href="https://github.com/SeleniumHQ/selenium/pull/17907">selenium #17907</a></article>
+    <article data-bug="5"><h3>Password blabber</h3><p>Opening a page with basic auth printed the raw password into the test report. The log now masks it.</p><a href="https://github.com/AutomatestHQ/shaft/pull/3754">shaft #3754</a></article>
+    <article data-bug="6"><h3>Case-blind mover</h3><p>Renaming <code>Foo.txt</code> to <code>foo.txt</code> on a Mac did nothing. The working code only ran on Windows.</p><a href="https://github.com/appium/appium/pull/23147">appium #23147</a></article>
+    <article data-bug="7"><h3>Result eater</h3><p>If a script returned an object with a <code>protocol</code> field, Appium mistook it for its own wrapper and threw parts away.</p><a href="https://github.com/appium/appium/pull/23121">appium #23121</a></article>
+  </div>
+</section>
+
+<section class="swarm" id="swarm">
+  <h2>163 merged pull requests</h2>
+  <p class="sub">One beetle for each, written in Java, TypeScript, Python, Ruby and C#. Counted on GitHub on 24 December 2026.</p>
+  <div id="groups"></div>
+</section>
+
+<section class="gestures" id="gestures">
+  <div class="words">
+    <h2>I taught an AI some gestures</h2>
+    <p class="sub">Appium MCP lets an AI assistant drive a real phone. These are some of the tools I added to it. Pick one and the phone will do it.</p>
+    <div class="chips" id="chips" role="group" aria-label="Gestures"></div>
+    <p class="say" id="say" aria-live="polite"></p>
+  </div>
+  <div class="stage">
+    <div class="phone" id="phone" aria-hidden="true">
+      <div class="screen">
+        <div class="pages"><div class="pg p1"><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="pg p2"><b></b><b></b><b></b></div></div>
+        <div class="slot"></div>
+        <div class="pet" id="pet"></div>
+        <div class="dialog"><span>Allow this beetle to use your camera?</span><u>Allow</u></div>
+        <div class="finger"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="path" id="path">
+  <h2>From civil engineering to test automation</h2>
+  <ol class="line">
+    <li><time>2016 to 2021</time><h3>B.Sc. in Civil Engineering</h3><p>Faculty of Engineering, Fayoum University</p></li>
+    <li><time>January 2023</time><h3>Harvard CS50</h3><p>C, algorithms, memory, data structures, Python, SQL, web and Flask. My solutions are <a href="https://github.com/Mochxd/Harvard-CS50">on GitHub</a>.</p></li>
+    <li><time>May 2023</time><h3>Mahara Tech</h3><p>Software testing concepts, test cases and bug reports, ISTQB Foundation, database fundamentals</p></li>
+    <li><time>July 2023</time><h3>ISTQB Certified Tester, Foundation Level</h3><p>Certificate 230712014. The same month I started Nezam Academy’s software testing and agile testing courses.</p></li>
+    <li><time>October 2023</time><h3>ISTQB Certified Agile Tester</h3><p>Certificate 231019038</p></li>
+    <li><time>November 2023</time><h3>Information Technology Institute</h3><p>Intensive Code Camp in software testing, New Capital branch</p></li>
+    <li><time>November 2025</time><h3>First Appium MCP pull request</h3><p><a href="https://github.com/appium/appium-mcp/pull/49">A swipe tool</a>. The other 162 merged ones came after it.</p></li>
+  </ol>
+
+  <div class="two">
+    <div>
+      <h2>What I work with</h2>
+      <dl>
+        <dt>Testing</dt><dd>Test cases and scenarios, exploratory testing, bug reports, requirements review, agile testing, SDLC and STLC</dd>
+        <dt>Automation</dt><dd>Appium, Selenium, SHAFT, mobile testing</dd>
+        <dt>APIs</dt><dd>Postman, Newman, REST Assured, Jenkins</dd>
+        <dt>Code</dt><dd>Java, TypeScript, Python, C, HTML, CSS, Bootstrap</dd>
+        <dt>Data and tracking</dt><dd>Microsoft SQL Server, Jira, Trello, Azure DevOps</dd>
+      </dl>
+    </div>
+    <div>
+      <h2>Where I practised</h2>
+      <dl>
+        <dt>Trello API</dt><dd>Postman tests for boards and tokens, automated with Newman and Jenkins</dd>
+        <dt>Restful Booker API</dt><dd>Test cases for creating, reading and updating bookings, run in Jenkins</dd>
+        <dt>Guru99 bank</dt><dd>Manual testing: requirements review, test cases and bug reports</dd>
+        <dt>Facebook</dt><dd>Exploratory testing of login and sign-up</dd>
+      </dl>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer id="contact">
+  <div class="bugs" id="footbugs" aria-hidden="true"></div>
+  <h2>Got a bug that won’t hold still?</h2>
+  <p class="mail"><a href="mailto:mohameddmostafa98@gmail.com">mohameddmostafa98@gmail.com</a></p>
+  <p class="links"><a href="tel:+201011818952">+20 101 181 8952</a><a href="https://www.linkedin.com/in/mochxd/">LinkedIn</a><a href="https://github.com/Mochxd">GitHub</a><span>Egypt</span></p>
+</footer>
+
+<div class="toast" id="toast" role="status" hidden><div class="pin" id="tpic"></div><div><strong id="tname"></strong><p id="ttext"></p><a id="tlink">Read the pull request</a></div><button type="button" id="tclose" aria-label="Close">×</button></div>
 <script src="script.js"></script>
-    </body>
+</body>
 </html>

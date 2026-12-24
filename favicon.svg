@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 120" style="--a:#d6124f;--b:#2b0f3a" aria-hidden="true">
+  <g fill="none" stroke="var(--k,#2b0f3a)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+    <g class="la"><path d="M24 52 6 44 2 32M80 72 95 74 100 84M24 90 10 101 9 114"/></g>
+    <g class="lb"><path d="M76 52 94 44 98 32M20 72 5 74 0 84M76 90 90 101 91 114"/></g>
+    <g fill="var(--k,#2b0f3a)"><path d="M45 26 38 15M55 26 62 15"/></g>
+  </g>
+  <ellipse cx="50" cy="32" rx="19.22" ry="13" fill="var(--k,#2b0f3a)"/>
+  <circle cx="39.46" cy="27" r="3.4" fill="#fff"/><circle cx="60.54" cy="27" r="3.4" fill="#fff"/>
+  <clipPath id="shell0"><ellipse cx="50" cy="76" rx="31" ry="37"/></clipPath>
+  <g clip-path="url(#shell0)">
+    <rect width="100" height="120" fill="var(--a)"/><circle cx="34.5" cy="58" r="5" fill="var(--b)"/><circle cx="65.5" cy="58" r="5" fill="var(--b)"/><circle cx="32.95" cy="80" r="6" fill="var(--b)"/><circle cx="67.05" cy="80" r="6" fill="var(--b)"/><circle cx="40.7" cy="99" r="4" fill="var(--b)"/><circle cx="59.3" cy="99" r="4" fill="var(--b)"/>
+    <path d="M50 30h50v90H63.95C82.55000000000001 90 81 55 50 30Z" fill="#2b0f3a" opacity=".18"/>
+    <ellipse cx="34.5" cy="56" rx="4" ry="9" fill="#fff" opacity=".55" transform="rotate(20 34.5 56)"/>
+  </g>
+  <path d="M50 40V113" stroke="var(--k,#2b0f3a)" stroke-width="2.5"/>
+  <ellipse cx="50" cy="76" rx="31" ry="37" fill="none" stroke="var(--k,#2b0f3a)" stroke-width="4"/>
+</svg>

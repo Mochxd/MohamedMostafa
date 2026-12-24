@@ -104,9 +104,9 @@ section>h2+.dim{margin-top:12px;max-width:60ch}
 .trail{position:relative;margin-top:40px}
 #line{position:sticky;top:0;width:100%;height:100vh;margin-bottom:-100vh;pointer-events:none}
 #stops{position:relative;padding:150px 0 110px}
-#stops li{width:min(300px,calc(50% - 80px));min-height:190px;padding-bottom:40px}
+#stops li{width:min(350px,calc(50% - 80px));min-height:190px;padding-bottom:40px}
 #stops li:nth-child(odd){margin-left:calc(50% + 80px)}
-#stops li:nth-child(even){margin-left:calc(50% - 80px - min(300px,calc(50% - 80px)));text-align:right}
+#stops li:nth-child(even){margin-left:calc(50% - 80px - min(350px,calc(50% - 80px)));text-align:right}
 #stops time{color:var(--dim)}
 #stops h3{margin:2px 0 6px}
 #stops p{color:var(--dim)}

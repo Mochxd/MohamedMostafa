@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mohamed Mostafa</title>
+<meta http-equiv="refresh" content="2;url=/MohamedMostafa/">
+<script>
+// The old site had separate pages. Send their links to the matching section.
+const page = location.pathname.split('/').pop().toLowerCase().replace('.html', '');
+const part = { projects: '#fixes', education: '#about', courses: '#about', certifications: '#about', skills: '#about', contact: '#contact' }[page] || '';
+location.replace('/MohamedMostafa/' + part);
+</script>
+<style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#0b0b0d;color:#e9e9ee;font:18px system-ui,sans-serif}a{color:inherit}</style>
+</head>
+<body><p>This page moved. <a href="/MohamedMostafa/">Open my portfolio</a></p></body>
+</html>

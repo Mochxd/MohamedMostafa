@@ -11,6 +11,7 @@ It is plain HTML, CSS and JavaScript, with no build step and no outside requests
 - **Pull request counts:** the list under "one dot per merged pull request" in `script.js`, plus the total and date in `index.html`
 - **CV:** replace `Mohamed CV.pdf`, keeping the name
 - **Portrait:** `portrait.js` holds the dots, made from a photo with `tools/portrait.py photo.jpg`
+- **After changing `style.css`, `script.js` or `portrait.js`:** raise the `?v=` number in `index.html`, so returning visitors don't keep the old file
 - **Colours:** the variables at the top of `style.css`
 
 The font is Urbanist. Its licence is in `fonts/`.

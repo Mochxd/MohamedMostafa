@@ -101,7 +101,7 @@ class Cloud {
     const first = !this.dots.length;
     if (first) this.dots = points.map(() => ({ x: 0, y: 0, vx: 0, vy: 0, tx: 0, ty: 0, a: 1, p: Math.random() * 7, c: Math.random() < .38 }));
     this.aim();
-    if (first) for (const d of this.dots) { const t = Math.random() * 7, r = 60 + Math.random() * 260; d.x = d.tx + Math.cos(t) * r; d.y = d.ty + Math.sin(t) * r; }
+    if (first) for (const d of this.dots) { const t = Math.random() * 7, r = Math.random() * 26; d.x = d.tx + Math.cos(t) * r; d.y = d.ty + Math.sin(t) * r; }
     if (calm) { this.jump(); this.draw(); }
   }
   aim() {
@@ -119,7 +119,10 @@ class Cloud {
     this.running = true; this.last = performance.now();
     const step = now => {
       if (!this.seen) { this.running = false; return; }
-      this.move(Math.min((now - this.last) / 16.7, 2.5), now / 1000); this.last = now;
+      // slow screens take several small steps, so the shape settles just as fast
+      const k = Math.min((now - this.last) / 16.7, 12), n = Math.ceil(k / 2);
+      for (let i = 0; i < n; i++) this.move(k / n, now / 1000);
+      this.last = now;
       this.draw();
       requestAnimationFrame(step);
     };

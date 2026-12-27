@@ -1,0 +1,24 @@
+{
+  "videos": [
+    {
+      "id": "qzsP711yAZM",
+      "label": "24 November 2026",
+      "title": "You wrote ID..Selenium sent CSS",
+      "note": ""
+    },
+    {
+      "id": "82bIyuMo01Q",
+      "label": "21 September 2026",
+      "title": "You Don’t Need to Be a Great Coder to Contribute to Open Source",
+      "note": ""
+    },
+    {
+      "id": "VEJdyrD8Mv0",
+      "label": "TestContrib, episode 1, 20 minutes",
+      "title": "Beyond Remote Commands: How We Revamped SSH in SHAFT Engine",
+      "note": "Why the remote terminal needed the work, and the story of how it changed. The code comes in part 2."
+    }
+  ],
+  "hidden_videos": [],
+  "posts": []
+}

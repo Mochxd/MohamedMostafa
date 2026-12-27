@@ -1,0 +1,58 @@
+name: Update the portfolio
+
+on:
+  schedule:
+    # Every day at 19:23 in Cairo. Off the hour, because GitHub is busiest then.
+    - cron: "23 19 * * *"
+      timezone: "Africa/Cairo"
+  workflow_dispatch:
+    inputs:
+      post_url:
+        description: "LinkedIn post link (leave all three empty to check YouTube now)"
+      post_title:
+        description: "Title to show on the site"
+      post_note:
+        description: "One sentence about it (optional)"
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency: update-portfolio
+
+jobs:
+  update:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Update the page
+        env:
+          YOUTUBE_CHANNEL_ID: UCj3hvrs2TDLj65PtgIP0XBA
+          POST_URL: ${{ inputs.post_url }}
+          POST_TITLE: ${{ inputs.post_title }}
+          POST_NOTE: ${{ inputs.post_note }}
+        run: |
+          if [ -n "$POST_URL$POST_TITLE$POST_NOTE" ]; then
+            python3 tools/update.py linkedin
+          else
+            python3 tools/update.py youtube
+          fi
+
+      - name: Publish if something changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add content.json index.html
+          if git diff --cached --quiet; then
+            echo "Nothing to publish."
+            exit 0
+          fi
+          git config user.name "Mohamed Mostafa"
+          git config user.email "122634626+Mochxd@users.noreply.github.com"
+          git commit -m "Update videos and posts"
+          git push
+          # A push made with the workflow's own token does not rebuild GitHub Pages, so ask for it.
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"

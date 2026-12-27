@@ -10,7 +10,7 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta name="theme-color" content="#0b0b0d">
 <link rel="preload" href="fonts/urbanist-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
 <a class="skip" href="#fixes">Skip to my work</a>
@@ -57,15 +57,24 @@
 <section id="stories">
   <h2>The stories behind the fixes</h2>
   <p class="dim">I write about these on <a href="https://www.linkedin.com/in/mochxd/">LinkedIn</a>, and I’ve started telling them on video.</p>
-  <a class="film" href="https://www.youtube.com/watch?v=VEJdyrD8Mv0">
+  <!-- auto:videos -->
+  <a class="film" href="https://www.youtube.com/watch?v=qzsP711yAZM">
     <span class="still" aria-hidden="true"><i></i></span>
-    <span><span class="dim">TestContrib, episode 1, 20 minutes</span><strong>Beyond Remote Commands: How We Revamped SSH in SHAFT Engine</strong><span class="dim">Why the remote terminal needed the work, and the story of how it changed. The code comes in part 2.</span><u>Watch on YouTube</u></span>
+    <span><span class="dim">24 November 2026</span><strong>You wrote ID..Selenium sent CSS</strong><u>Watch on YouTube</u></span>
   </a>
+  <h3 class="sub">Earlier videos</h3>
+  <ul class="more">
+    <li><a href="https://www.youtube.com/watch?v=82bIyuMo01Q">You Don’t Need to Be a Great Coder to Contribute to Open Source</a><p>21 September 2026</p></li>
+    <li><a href="https://www.youtube.com/watch?v=VEJdyrD8Mv0">Beyond Remote Commands: How We Revamped SSH in SHAFT Engine</a><p>TestContrib, episode 1, 20 minutes</p></li>
+  </ul>
+  <!-- /auto:videos -->
   <ul class="tales">
     <li><p class="spec drop" aria-hidden="true">T<i>h</i><i>e</i>QuickBrownFox123!</p><div><h3>The letters that went missing</h3><p>I typed <code>TheQuickBrownFox123!</code> into an iPhone app and got <code>TQuickBrownFox123!</code>. Keys sent while the keyboard is still opening can get lost. Appium now has a setting, <code>keyboardWaitTimeout</code>, that waits for the keyboard first.</p><a href="https://github.com/appium/appium-ios/pull/93">appium-ios #93</a></div></li>
     <li><p class="spec mask" aria-hidden="true"><span>MyP@ss1!</span><span>**SECURE**</span></p><div><h3>The password that wouldn’t hide</h3><p>I told Appium to hide <code>MyP@ss1!</code> from its logs, and it kept printing it. I blamed my own setup for two days. The filter could never match a value that starts or ends with a symbol.</p><a href="https://github.com/appium/appium/pull/22553">appium #22553</a></div></li>
     <li><p class="spec" aria-hidden="true">appium_list_apps</p><div><h3>The bug in my own pocket</h3><p>Listing apps failed on Android phones with a work profile or a second user, and my own Samsung was one of them. Code review turned my workaround into a simpler fix that asks the driver directly.</p><a href="https://github.com/appium/appium-mcp/pull/169">appium-mcp #169</a></div></li>
   </ul>
+  <!-- auto:posts -->
+  <!-- /auto:posts -->
   <h3 class="sub">Two tips you can use today</h3>
   <div class="tips">
     <div><h4>Find Jetpack Compose elements by id</h4><p>Appium can’t find a Compose <code>testTag</code> by id until you expose tags as resource ids. Once, near the root, is enough.</p><pre tabindex="0"><code>Modifier.semantics {

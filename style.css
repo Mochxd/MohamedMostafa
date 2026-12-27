@@ -82,6 +82,10 @@ section>h2+.dim{margin-top:12px;max-width:60ch}
 .wait.mask span:first-child{opacity:1}
 .wait.mask span:last-child{opacity:0}
 .sub{margin-top:72px;font-size:26px}
+.more{margin-top:24px;border-top:1px solid var(--hair)}
+.more li{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:4px 5vw;align-items:center;border-bottom:1px solid var(--hair);padding:14px 0}
+.more a{padding:8px 0;font-weight:600;overflow-wrap:anywhere}
+.more p{color:var(--dim)}
 .tips{display:grid;grid-template-columns:1fr 1fr;gap:40px 5vw;margin-top:24px}
 h4{margin:0;font-size:20px;font-weight:600;line-height:1.25}
 .tips p{color:var(--dim);margin-top:6px;max-width:50ch}
@@ -162,7 +166,7 @@ footer .links{color:var(--dim)}
   .card>div{min-height:170px}
   .intro{grid-row:4}
   pre{padding:16px;font-size:13px}
-  #gestures,.two,.film,.tales li,.tips{grid-template-columns:minmax(0,1fr)}
+  #gestures,.two,.film,.tales li,.more li,.tips{grid-template-columns:minmax(0,1fr)}
   .grp{grid-template-columns:70px 1fr}.grp div{grid-column:1/-1}
   #stops{padding-top:90px}
   #stops li:nth-child(n){width:auto;margin-left:74px;text-align:left}

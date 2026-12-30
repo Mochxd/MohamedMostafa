@@ -49,9 +49,16 @@
 </section>
 
 <section id="open">
-  <h2>163 merged pull requests</h2>
-  <p class="dim">One dot for each, in Java, TypeScript, Python, Ruby and C#. Counted on GitHub on 24 December 2026.</p>
+  <h2>188 merged pull requests</h2>
+  <p class="dim">One dot for each, in Java, TypeScript, Python, Ruby and C#. Counted on GitHub on 30 December 2026.</p>
   <div id="groups"></div>
+  <h3 class="sub">Fixed in the last week of 2026</h3>
+  <ul class="more">
+    <li><a href="https://github.com/appium/appium/pull/23382">The endless session that ended at once</a><p>Ask Appium for a very long idle timeout, like 9999999 seconds, and the session closed about a millisecond after going idle. Now it waits.</p></li>
+    <li><a href="https://github.com/AutomatestHQ/shaft/pull/8753">The failure nobody heard</a><p>A failed <code>verifyThat()</code> inside a test with a timeout was lost, and the test passed. Now it’s reported.</p></li>
+    <li><a href="https://github.com/AutomatestHQ/shaft/pull/8759">The typo that passed</a><p>Misspell a JSONPath in a list check and SHAFT found nothing to compare, so the check passed. Now it fails.</p></li>
+    <li><a href="https://github.com/AutomatestHQ/shaft/pull/8700">The password in the error</a><p>A failed database connection could print its password in the log. SHAFT now masks it.</p></li>
+  </ul>
 </section>
 
 <section id="stories">
@@ -113,7 +120,7 @@ Modifier.testTag("login_button")</code></pre></div>
     <li><time>November 2021</time><h3>Information Technology Institute</h3><p>A four-month intensive diploma in software testing and quality assurance</p></li>
     <li><time>February 2022 to June 2024</time><h3>Software Testing Engineer, Zetaton</h3><p>Tested a large ride-hailing app on iOS, Android and the web, fully remote. I wrote the API tests in Postman and the automated ones in Selenium and Java.</p></li>
     <li><time>July 2024 to June 2026</time><h3>QA and Testing Automation Engineer, Vodafone Egypt</h3><p>Covered 500+ scenarios for the Ana Vodafone app on iOS and Android, built its Selenium and Appium frameworks, and coordinated releases across squads. A log tracker I built cut debugging time by about 40%.</p></li>
-    <li><time>November 2025</time><h3>First Appium MCP pull request</h3><p><a href="https://github.com/appium/appium-mcp/pull/49">A swipe tool</a>. The other 162 merged ones came after it.</p></li>
+    <li><time>November 2025</time><h3>First Appium MCP pull request</h3><p><a href="https://github.com/appium/appium-mcp/pull/49">A swipe tool</a>. The other 187 merged ones came after it.</p></li>
     <li><time>July 2026 to now</time><h3>Software Senior Associate, Testing Engineer, PwC ETIC</h3><p>Testing a UK client’s move to Microsoft Dynamics 365, and helping to shape the test automation framework behind it.</p></li>
   </ol></div>
   <div class="two">
@@ -158,6 +165,6 @@ Modifier.testTag("login_button")</code></pre></div>
 </footer>
 
 <script src="portrait.js?v=3"></script>
-<script src="script.js?v=3"></script>
+<script src="script.js?v=4"></script>
 </body>
 </html>

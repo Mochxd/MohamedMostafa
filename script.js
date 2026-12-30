@@ -195,9 +195,9 @@ still($('pet'), BUGS[2], 1500, .8);
 /* ---------- one dot per merged pull request ---------- */
 const search = repo => 'https://github.com/search?type=pullrequests&q=' + encodeURIComponent('author:Mochxd is:pr is:merged ' + repo);
 $('groups').innerHTML = [
-  ['Appium MCP', 70, 'repo:appium/appium-mcp', BUGS[1].tint],
-  ['Appium', 55, 'repo:appium/appium', BUGS[3].tint],
-  ['SHAFT', 24, 'repo:AutomatestHQ/shaft', BUGS[5].tint],
+  ['Appium MCP', 71, 'repo:appium/appium-mcp', BUGS[1].tint],
+  ['Appium', 58, 'repo:appium/appium', BUGS[3].tint],
+  ['SHAFT', 45, 'repo:AutomatestHQ/shaft', BUGS[5].tint],
   ['Selenium', 10, 'repo:SeleniumHQ/selenium', BUGS[0].tint],
   ['Appium drivers and SHAFT docs', 4, 'repo:appium/appium-xcuitest-driver repo:appium/appium-ios repo:ShaftHQ/shafthq.github.io', '#e9e9ee'],
 ].map(([name, n, q, c]) => `<div class="grp" style="--c:${c}"><strong>${n}</strong><a href="${search(q)}">${name}</a><div aria-hidden="true">${'<i></i>'.repeat(n)}</div></div>`).join('');
